@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌命运解读 - 深度分析您的命运</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <div class="logo">
+                <h1><i class="fas fa-crystal-ball"></i> 塔罗牌命运解读</h1>
+                <p>深度分析 · 专业解读 · 命运指引</p>
+            </div>
+        </header>
+
+        <!-- 主要内容 -->
+        <main class="main-content">
+            <!-- 介绍部分 -->
+            <section class="intro-section">
+                <h2>揭开命运的神秘面纱</h2>
+                <p>通过古老的塔罗牌智慧，为您提供深度的命运分析和人生指引</p>
+                <div class="tarot-cards-preview">
+                    <div class="card-preview" data-card="fool">愚者</div>
+                    <div class="card-preview" data-card="magician">魔术师</div>
+                    <div class="card-preview" data-card="high-priestess">女祭司</div>
+                    <div class="card-preview" data-card="empress">皇后</div>
+                    <div class="card-preview" data-card="emperor">皇帝</div>
+                </div>
+            </section>
+
+            <!-- 塔罗牌介绍 -->
+            <section class="tarot-intro">
+                <h3>什么是塔罗牌？</h3>
+                <p>塔罗牌是一种古老的占卜工具，由78张牌组成，分为大阿卡那（22张）和小阿卡那（56张）。每张牌都蕴含着深刻的象征意义和人生智慧，能够帮助我们更好地理解自己的处境和未来的可能性。</p>
+            </section>
+
+            <!-- 算命表单 -->
+            <section class="fortune-section">
+                <form id="fortuneForm" class="fortune-form">
+                    <h3><i class="fas fa-question-circle"></i> 开始您的塔罗牌解读</h3>
+                    
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> 姓名</label>
+                        <input type="text" id="name" name="name" placeholder="请输入您的真实姓名" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate"><i class="fas fa-calendar-alt"></i> 出生日期</label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender"><i class="fas fa-venus-mars"></i> 性别</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">请选择性别</option>
+                            <option value="male">男</option>
+                            <option value="female">女</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="question-type"><i class="fas fa-star"></i> 问题类型</label>
+                        <select id="question-type" name="question-type" required>
+                            <option value="">选择您想了解的问题类型</option>
+                            <option value="career">事业发展</option>
+                            <option value="love">感情婚姻</option>
+                            <option value="wealth">财运投资</option>
+                            <option value="health">健康养生</option>
+                            <option value="general">综合运势</option>
+                            <option value="decision">重要决策</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="question"><i class="fas fa-comment"></i> 具体问题描述</label>
+                        <textarea id="question" name="question" placeholder="请详细描述您想了解的具体问题，例如：最近工作遇到瓶颈，想知道如何突破；或者感情方面有些困惑，想知道未来的发展..." rows="4" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="spread-type"><i class="fas fa-cards"></i> 牌阵选择</label>
+                        <select id="spread-type" name="spread-type" required>
+                            <option value="">选择牌阵类型</option>
+                            <option value="celtic-cross">凯尔特十字（综合全面）</option>
+                            <option value="three-cards">三张牌（过去-现在-未来）</option>
+                            <option value="relationship">关系牌阵（感情分析）</option>
+                            <option value="career-path">事业道路牌阵</option>
+                            <option value="single-card">单张牌指引</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-magic"></i> 开始塔罗牌解读
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>© 2024 塔罗牌命运解读 | 命运掌握在自己手中，本解读仅供参考和娱乐</p>
+            <p class="disclaimer">免责声明：塔罗牌解读仅供娱乐和参考，不应作为人生重大决策的唯一依据</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
